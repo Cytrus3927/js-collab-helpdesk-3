@@ -17,7 +17,12 @@ function createItem() {
         nazwa: itemName.trim(),
         itemType: itemType.trim(),
     };
-
-    shoppingListArray.push(newItem);
-    localStorage.setItem('shoppingList', JSON.stringify(shoppingListArray));
+	
+	try{
+		checkNewItem(NewItem,shoppingListArray)
+		shoppingListArray.push(newItem);
+		localStorage.setItem('shoppingList', JSON.stringify(shoppingListArray));
+	}	catch(error){
+		alert.(error.message);
+		}
 }
