@@ -19,10 +19,10 @@ function createItem() {
     };
 	
 	try{
-		checkNewItem(NewItem,shoppingListArray)
+		checkNewItem(newItem,shoppingListArray)
 		shoppingListArray.push(newItem);
 		localStorage.setItem('shoppingList', JSON.stringify(shoppingListArray));
 	}	catch(error){
-		alert.(error.message);
+		alert(error.message);
 		}
 }
